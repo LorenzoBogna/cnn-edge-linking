@@ -1,18 +1,26 @@
-# Virtual environment
+# Virtual environments
 .venv/
+venv/
 
-# Python cache
+# Python cache and tooling
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# macOS
+# Operating system files
 .DS_Store
+Thumbs.db
 
 # Model checkpoints
-checkpoints_list/
-checkpoints_v3/
+checkpoints/
+checkpoints_*/
+*.pt
+*.pth
 
 # Generated images / outputs
 nuove_immagini/
+output/
 output_list/
 output_ste/
